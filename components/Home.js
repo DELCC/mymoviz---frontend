@@ -43,7 +43,7 @@ function Home() {
   ];*/
 
   useEffect(() =>{
-    fetch('http://localhost:3000/movies')
+    fetch('https://mymoviz-backend-topaz-nine.vercel.app/movies')
     .then(response => response.json())
     .then(data => {setMoviesData(data.movies);
       console.log(data.movies);
